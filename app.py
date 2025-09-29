@@ -130,6 +130,7 @@ def update_dashboard(adoption_range):
         insights
     )
 
+server = app.server
 
 if __name__ == "__main__":
     app.run(debug=True)
