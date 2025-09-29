@@ -69,7 +69,8 @@ hackathon-dashboard/
 ├── requirements.txt        # Dependencies
 └── README.md               # Documentation
 
-
+## Live Demo
+https://hackathon-dashboard-two.vercel.app/
 ## Screenshots
 
 ### Dashboard Overview
